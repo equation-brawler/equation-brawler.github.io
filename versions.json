@@ -1,0 +1,231 @@
+{
+ "current": "0.9",
+ "news": {
+  "id": "2026-12-08-modifiers-titles",
+  "title": "What's New",
+  "notes": [
+   "*Run modifiers: pick one every 3 waves.",
+   "*Player titles, with a Titles tab in the Wardrobe.",
+   "*New powerup: Impulse, with its own upgrade branch.",
+   "Card rarity changes.",
+   "Chain Rule removed.",
+   "Fixes and tweaks."
+  ]
+ },
+ "versions": [
+  {
+   "id": "0.9",
+   "date": "2026-12-01",
+   "title": "The Integrator",
+   "notes": [
+    "Final boss at wave 20: The Integrator.",
+    "Gaussian flag.",
+    "Polynomial and Pascal’s Triangle: rebalanced.",
+    "Polynomial: now legendary.",
+    "4 powerup slots from the start.",
+    "Graviton: Hawking Radiation.",
+    "Upgrade ready alerts.",
+    "Boss rewards: the Oscillator and the Identity.",
+    "Proof odds.",
+    "Fixes and tweaks."
+   ],
+   "later": [
+    {
+     "date": "2026-12-03",
+     "notes": [
+      "Air dash, and the Kinematics chain in the upgrade tree.",
+      "New jump and landing animations.",
+      "In-game chat, with Game chat in co-op.",
+      "Leaderboard: waves past 100."
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "notes": [
+      "Player profiles.",
+      "Lifetime stats.",
+      "Auto-update."
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "notes": [
+      "Run modifiers.",
+      "Player titles and the Wardrobe Titles tab.",
+      "New powerup: Impulse, with its own upgrade branch.",
+      "Card rarity changes; Chain Rule removed.",
+      "Fixes and tweaks."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0.8",
+   "date": "2026-11-30",
+   "title": "Together",
+   "notes": [
+    "The Identity: rebalanced.",
+    "Save co-op runs.",
+    "Rejoin co-op runs.",
+    "See who's online.",
+    "Co-op invites.",
+    "Co-op fixes."
+   ],
+   "ref": "v0.8"
+  },
+  {
+   "id": "0.7",
+   "date": "2026-11-29",
+   "title": "The ∞",
+   "notes": [
+    "The ∞.",
+    "f(∞) super shots.",
+    "∞ upgrade branch.",
+    "Fixes and tweaks."
+   ],
+   "ref": "v0.7"
+  },
+  {
+   "id": "0.6",
+   "date": "2026-11-26",
+   "title": "Cards and Cosmetics",
+   "notes": [
+    "Chain Rule.",
+    "Square Root.",
+    "Upper Bound.",
+    "Prime Factorization.",
+    "Live card demos.",
+    "New menu layout."
+   ],
+   "later": [
+    {
+     "date": "2026-11-27",
+     "notes": [
+      "Flags: f(x), Imaginary, Mandelbrot, Euler's Identity, Aleph-Null.",
+      "Mythic cosmetics.",
+      "New heads.",
+      "Binary trail.",
+      "Upgraded Mortarboard.",
+      "Card rarity rework.",
+      "Boss reward banner.",
+      "Animated Pi flag.",
+      "New flags: Five Hearts, Root Two, Lucky, Treasure, Wilted Rose.",
+      "Laurels for the Global top 3.",
+      "New hit effects: Tally Marks, Sine Shock, Balloons, Tombstone, Q.E.D., Lightning, Sky Beam, Divide by Zero.",
+      "Fixes and tweaks."
+     ]
+    }
+   ],
+   "ref": "v0.6"
+  },
+  {
+   "id": "0.5",
+   "date": "2026-11-24",
+   "title": "Co-op",
+   "notes": [
+    "Online co-op.",
+    "Music.",
+    "Credits.",
+    "Save & quit.",
+    "Upgraded hats.",
+    "Fixes and tweaks."
+   ],
+   "later": [
+    {
+     "date": "2026-11-25",
+     "notes": [
+      "The i: −i.",
+      "Boss music.",
+      "Global chat.",
+      "Co-op leaderboard.",
+      "Co-op: the i on wave 5.",
+      "Shop prices and rewards.",
+      "Harmonic Decay.",
+      "Fixes and tweaks."
+     ]
+    }
+   ],
+   "ref": "v0.5"
+  },
+  {
+   "id": "0.4",
+   "date": "2026-11-22",
+   "title": "The Identity",
+   "notes": [
+    "Wave 15 boss: The Identity."
+   ],
+   "later": [
+    {
+     "date": "2026-11-23",
+     "notes": [
+      "The Index.",
+      "New main menu.",
+      "Themed waves.",
+      "Resume runs.",
+      "Run inspector.",
+      "Tutorial.",
+      "Turkey Hat."
+     ]
+    }
+   ],
+   "ref": "v0.4"
+  },
+  {
+   "id": "0.3",
+   "date": "2026-11-21",
+   "title": "The Big Update",
+   "notes": [
+    "Main menu: Shop, Wardrobe, Leaderboard, Codes, Settings.",
+    "Coins, crystals and gems.",
+    "Cosmetics.",
+    "Sound effects.",
+    "Upgrade tree (B).",
+    "Hearts.",
+    "Abilities on F, C and V.",
+    "New powerups and enemies.",
+    "Mythic rarity: Graviton.",
+    "Quadratic Guns.",
+    "Quests.",
+    "Public leaderboard."
+   ],
+   "ref": "v0.3"
+  },
+  {
+   "id": "0.2",
+   "date": "2026-10-03",
+   "title": "The Oscillator",
+   "notes": [
+    "Wave 10: the Oscillator.",
+    "The sin and cos hammers.",
+    "The Forge Table."
+   ],
+   "ref": "v0.2"
+  },
+  {
+   "id": "0.1",
+   "date": "2026-10-02",
+   "title": "Powerups and the Proof",
+   "notes": [
+    "Theorem cards after waves 5 and 8: pick one, or skip for +1 heart.",
+    "New powerups: Pascal's Triangle, Gauss's Sum, Perfect Numbers, Zeno's Paradox, Fibonacci Well.",
+    "Legendary reveal, research orbs and reroll.",
+    "Controls list and admin access (bottom right).",
+    "Hold Tab to see your powerups.",
+    "You start with only f(x) = 0."
+   ],
+   "ref": "v0.1"
+  },
+  {
+   "id": "0",
+   "date": "2026-09-29",
+   "ref": "v0",
+   "title": "First playable",
+   "notes": [
+    "Movement, f(x) = 0, sin x and x².",
+    "Waves of numbers.",
+    "Wave 5: the imaginary unit i."
+   ]
+  }
+ ],
+ "build": "708fea5-mxiz7h4x"
+}
